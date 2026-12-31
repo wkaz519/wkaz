@@ -1,0 +1,6 @@
+{
+  "package": "kioku_duo_probe",
+  "name": "Kioku Duo Probe",
+  "human_version": "0.1.0",
+  "min_point_version": 261100
+}
